@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 310" width="1100" height="310" role="img" aria-labelledby="title desc">
+  <title id="title">Smit Prajapati — Full Stack Developer</title>
+  <desc id="desc">Software development, DevOps and open source. An illustrated code-to-deployment pipeline.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0a1423"/><stop offset="1" stop-color="#10283a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#58d5cf"/><stop offset="1" stop-color="#65a9fa"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#0f6d81" stop-opacity=".30"/><stop offset="1" stop-color="#0f6d81" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6da0c5" stroke-opacity=".08"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1098" height="308" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    .signal { animation: signal 3.6s ease-in-out infinite; }
+    .signal2 { animation-delay: 1.15s; }
+    @keyframes pulse { 0%,100% {opacity:.65} 50% {opacity:1} }
+    @keyframes signal { 0%,100% {opacity:0} 20%,80% {opacity:1} }
+    @media (prefers-reduced-motion: reduce) { .pulse,.signal {animation:none;opacity:1} }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1100" height="310" fill="url(#bg)"/>
+    <rect width="1100" height="310" fill="url(#grid)"/>
+    <ellipse cx="885" cy="150" rx="315" ry="225" fill="url(#halo)"/>
+    <rect x="0" y="0" width="1100" height="5" fill="url(#accent)"/>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <circle cx="59" cy="51" r="5" fill="#58d5cf" class="pulse"/>
+      <text x="73" y="56" fill="#92d8d6" font-size="15" font-weight="600" letter-spacing="2.8">GITHUB / SMIT2192</text>
+      <text x="54" y="130" fill="#f4f8ff" font-size="66" font-weight="700" letter-spacing="-2.2">Smit Prajapati</text>
+      <text x="58" y="176" fill="#76e1dc" font-size="28" font-weight="600">Full Stack Developer</text>
+      <text x="59" y="222" fill="#b8c9dd" font-size="20">Web applications · DevOps · Open source</text>
+      <rect x="59" y="253" width="500" height="3" rx="1.5" fill="#28495b"/>
+      <rect x="59" y="253" width="97" height="3" rx="1.5" fill="url(#accent)"/>
+    </g>
+    <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+      <rect x="650" y="44" width="400" height="222" rx="15" fill="#0c1d2d" stroke="#35566a"/>
+      <path d="M650 82H1050" stroke="#35566a"/>
+      <circle cx="670" cy="63" r="4" fill="#fa8994"/><circle cx="683" cy="63" r="4" fill="#e9be72"/><circle cx="696" cy="63" r="4" fill="#58d5cf"/>
+      <text x="720" y="68" fill="#9eb5c8" font-size="13">development pipeline</text>
+      <path d="M696 114V218" stroke="#416577" stroke-width="2" stroke-dasharray="4 5"/>
+      <circle cx="696" cy="114" r="13" fill="#123c48" stroke="#58d5cf"/>
+      <path d="M690 114l4 4 8-8" fill="none" stroke="#77e9d7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="721" y="113" fill="#eef7ff" font-size="17" font-weight="700">CODE</text>
+      <text x="722" y="132" fill="#94aabd" font-size="13">Build web applications</text>
+      <circle cx="696" cy="166" r="13" fill="#17354b" stroke="#65a9fa"/>
+      <path d="M690 166h12M696 160v12" stroke="#8ac2ff" stroke-width="2" stroke-linecap="round"/>
+      <text x="721" y="165" fill="#eef7ff" font-size="17" font-weight="700">BUILD</text>
+      <text x="722" y="184" fill="#94aabd" font-size="13">Automate delivery</text>
+      <circle cx="696" cy="218" r="13" fill="#123c48" stroke="#58d5cf"/>
+      <path d="M690 218h12m-5-5 5 5-5 5" fill="none" stroke="#77e9d7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="721" y="217" fill="#eef7ff" font-size="17" font-weight="700">DEPLOY</text>
+      <text x="722" y="236" fill="#94aabd" font-size="13">Operate on Linux</text>
+      <circle cx="1019" cy="114" r="4" fill="#58d5cf" class="signal"/><circle cx="1019" cy="166" r="4" fill="#65a9fa" class="signal signal2"/>
+      <circle cx="1019" cy="218" r="4" fill="#58d5cf" class="pulse"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1098" height="308" rx="20" fill="none" stroke="#36546c" stroke-width="2"/>
+</svg>

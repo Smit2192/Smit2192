@@ -1,12 +1,88 @@
-- 👋 Hi, I’m @Smit2192
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<p align="center">
+  <img src="./assets/profile-header.svg" width="100%" alt="Smit Prajapati — Full Stack Developer | Web applications, DevOps and open source" />
+</p>
 
-<!---
-Smit2192/Smit2192 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <a href="https://github.com/Smit2192?tab=repositories">Explore repositories</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Smit2192/VPSPanel-Community">VPSPanel Community</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Smit2192/portfolio">Portfolio source</a>
+</p>
+
+## About me
+
+Hey, I'm **Smit Prajapati** — a full stack developer interested in building web applications, automating deployments, and making software easier to operate.
+
+My current open-source focus is **VPSPanel Community**, a self-hosted deployment and monitoring dashboard for Linux servers. I enjoy working across the application stack, from user interfaces and backend APIs to databases and deployment workflows.
+
+- **Development:** web applications and backend systems
+- **Infrastructure:** Linux servers, deployment automation, and monitoring
+- **Open source:** practical tools, documentation, and community contributions
+
+## Technology stack
+
+**Backend & data**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-C43C35?style=flat-square)
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=171717)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Infrastructure & delivery**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=171717)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Featured work
+
+### [VPSPanel Community](https://github.com/Smit2192/VPSPanel-Community)
+
+[![Community checks](https://github.com/Smit2192/VPSPanel-Community/actions/workflows/checks.yml/badge.svg)](https://github.com/Smit2192/VPSPanel-Community/actions/workflows/checks.yml)
+[![GitHub stars](https://img.shields.io/github/stars/Smit2192/VPSPanel-Community?style=flat-square&color=159e98)](https://github.com/Smit2192/VPSPanel-Community/stargazers)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-159e98?style=flat-square)](https://github.com/Smit2192/VPSPanel-Community/blob/main/LICENSE)
+
+A self-hosted VPS management panel for Linux, built around ASP.NET Core and SQL Server. It brings project configuration, GitHub-driven builds, deployment workflows, and server monitoring into one dashboard.
+
+| Area | What the project explores |
+| :--- | :--- |
+| Deploy | GitHub Actions integration and staged application deployments |
+| Manage | Project setup, service configuration, and Linux provisioning |
+| Monitor | Host metrics, project health checks, and alert records |
+
+**Status:** community preview · not a production-readiness claim.
+
+[Read the docs](https://github.com/Smit2192/VPSPanel-Community#readme) · [Explore the roadmap](https://github.com/Smit2192/VPSPanel-Community/blob/main/ROADMAP.md) · [Contribute](https://github.com/Smit2192/VPSPanel-Community/blob/main/CONTRIBUTING.md)
+
+### More projects
+
+| Project | Overview |
+| :--- | :--- |
+| [Personal Portfolio](https://github.com/Smit2192/portfolio) | Developer portfolio built with HTML, JavaScript, and Tailwind CSS. |
+| [Tanvi Cafe](https://github.com/Smit2192/Tanvi-Cafe) | Café website and menu interface built with HTML and CSS. |
+
+[View all public repositories →](https://github.com/Smit2192?tab=repositories)
+
+## GitHub activity
+
+Follow my latest public contributions and project updates on my [GitHub activity timeline](https://github.com/Smit2192#contribution-activity).
+
+[![Public followers](https://img.shields.io/github/followers/Smit2192?style=flat-square&logo=github&label=Followers&color=159e98)](https://github.com/Smit2192?tab=followers)
+[![VPSPanel Community forks](https://img.shields.io/github/forks/Smit2192/VPSPanel-Community?style=flat-square&logo=github&label=VPSPanel%20forks&color=159e98)](https://github.com/Smit2192/VPSPanel-Community/forks)
+
+## Connect
+
+- Explore my work: [github.com/Smit2192](https://github.com/Smit2192)
+- Discuss ideas, issues, or contributions: [VPSPanel Community Discussions & Issues](https://github.com/Smit2192/VPSPanel-Community/issues)
+
+<p align="center">
+  <sub>Thanks for stopping by! Build useful things. Keep learning. Share what works.</sub>
+</p>
