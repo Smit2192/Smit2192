@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://github.com/Smit2192?tab=repositories">Explore repositories</a> &nbsp;·&nbsp;
   <a href="https://github.com/Smit2192/VPSPanel-Community">VPSPanel Community</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Smit2192/portfolio">Portfolio source</a>
+  <a href="https://github.com/Smit2192/portfolio">Portfolio</a> &nbsp;·&nbsp;
+  <a href="#github-activity">GitHub stats</a>
 </p>
 
 ## About me
@@ -44,7 +45,7 @@ My current open-source focus is **VPSPanel Community**, a self-hosted deployment
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-## Featured work
+## Featured repositories
 
 ### [VPSPanel Community](https://github.com/Smit2192/VPSPanel-Community)
 
@@ -60,7 +61,7 @@ A self-hosted VPS management panel for Linux, built around ASP.NET Core and SQL 
 | Manage | Project setup, service configuration, and Linux provisioning |
 | Monitor | Host metrics, project health checks, and alert records |
 
-**Status:** community preview.
+**Status:** community preview · Apache 2.0 open source.
 
 [Read the docs](https://github.com/Smit2192/VPSPanel-Community#readme) · [Explore the roadmap](https://github.com/Smit2192/VPSPanel-Community/blob/main/ROADMAP.md) · [Contribute](https://github.com/Smit2192/VPSPanel-Community/blob/main/CONTRIBUTING.md)
 
@@ -68,8 +69,8 @@ A self-hosted VPS management panel for Linux, built around ASP.NET Core and SQL 
 
 | Project | Overview |
 | :--- | :--- |
-| [Personal Portfolio](https://github.com/Smit2192/portfolio) | Developer portfolio built with HTML, JavaScript, and Tailwind CSS. |
-| [Tanvi Cafe](https://github.com/Smit2192/Tanvi-Cafe) | Café website and menu interface built with HTML and CSS. |
+| [Personal Portfolio](https://github.com/Smit2192/portfolio) | Responsive developer portfolio with interactive projects, Chart.js skills visualization, and Tailwind CSS. |
+| [Tanvi Cafe](https://github.com/Smit2192/Tanvi-Cafe) | Café menu and interactive billing demo with quantities, itemized receipts, and print controls. |
 
 [View all public repositories →](https://github.com/Smit2192?tab=repositories)
 
