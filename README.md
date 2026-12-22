@@ -41,6 +41,8 @@ My current open-source focus is **VPSPanel Community**, a self-hosted deployment
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ## Featured work
 
@@ -72,6 +74,14 @@ A self-hosted VPS management panel for Linux, built around ASP.NET Core and SQL 
 [View all public repositories →](https://github.com/Smit2192?tab=repositories)
 
 ## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/stats-light.svg" />
+  <img alt="Daily GitHub statistics: public repositories, earned stars, calendar contributions, active days, streaks, and top public repository languages" src="./assets/activity/stats-light.svg" width="100%" />
+</picture>
+
+<sub>Live data from the GitHub API, refreshed daily. Language percentages reflect source bytes in owned public non-fork projects, not proficiency.</sub>
 
 Follow my latest public contributions and project updates on my [GitHub activity timeline](https://github.com/Smit2192?tab=overview).
 
