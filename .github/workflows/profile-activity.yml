@@ -1,4 +1,4 @@
-name: Profile contribution animation
+name: Profile activity and statistics
 
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - '.github/workflows/profile-activity.yml'
+      - 'scripts/generate_profile_stats.py'
     branches: [main]
 
 permissions:
@@ -21,6 +22,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Read profile generator
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Generate public GitHub statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_profile_stats.py
       - name: Generate contribution animation
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
@@ -31,7 +40,7 @@ jobs:
       - name: Store generated SVGs
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: contribution-animation
+          name: profile-activity-assets
           path: dist/*.svg
           if-no-files-found: error
           retention-days: 1
@@ -57,11 +66,13 @@ jobs:
         run: |
           test -s assets/activity/contributions-light.svg
           test -s assets/activity/contributions-dark.svg
-          git add -- assets/activity/contributions-light.svg assets/activity/contributions-dark.svg
+          test -s assets/activity/stats-light.svg
+          test -s assets/activity/stats-dark.svg
+          git add -- assets/activity/contributions-light.svg assets/activity/contributions-dark.svg assets/activity/stats-light.svg assets/activity/stats-dark.svg
           if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public contribution animation'
+          git commit -m 'Refresh public profile activity and statistics'
           git push origin HEAD:main
