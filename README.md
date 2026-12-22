@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://github.com/Smit2192?tab=repositories">Explore repositories</a> &nbsp;·&nbsp;
   <a href="https://github.com/Smit2192/VPSPanel-Community">VPSPanel Community</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Smit2192/portfolio">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://smit2192.github.io/portfolio/">Live portfolio</a> &nbsp;·&nbsp;
+  <a href="https://smit2192.github.io/portfolio/resume.html">Resume</a> &nbsp;·&nbsp;
   <a href="#github-activity">GitHub stats</a>
 </p>
 
@@ -63,14 +64,14 @@ A self-hosted VPS management panel for Linux, built around ASP.NET Core and SQL 
 
 **Status:** community preview · Apache 2.0 open source.
 
-[Read the docs](https://github.com/Smit2192/VPSPanel-Community#readme) · [Explore the roadmap](https://github.com/Smit2192/VPSPanel-Community/blob/main/ROADMAP.md) · [Contribute](https://github.com/Smit2192/VPSPanel-Community/blob/main/CONTRIBUTING.md)
+[Read the docs](https://github.com/Smit2192/VPSPanel-Community/blob/main/Docs/README.md) · [Project case study](https://smit2192.github.io/portfolio/case-studies/vpspanel.html) · [Explore the roadmap](https://github.com/Smit2192/VPSPanel-Community/blob/main/ROADMAP.md) · [Contribute](https://github.com/Smit2192/VPSPanel-Community/blob/main/CONTRIBUTING.md)
 
 ### More projects
 
 | Project | Overview |
 | :--- | :--- |
-| [Personal Portfolio](https://github.com/Smit2192/portfolio) | Responsive developer portfolio with interactive projects, Chart.js skills visualization, and Tailwind CSS. |
-| [Tanvi Cafe](https://github.com/Smit2192/Tanvi-Cafe) | Café menu and interactive billing demo with quantities, itemized receipts, and print controls. |
+| [Personal Portfolio](https://github.com/Smit2192/portfolio) | Responsive, dependency-free portfolio with accessible navigation, theme switching, case studies, and a printable résumé. [Live site](https://smit2192.github.io/portfolio/) |
+| [Tanvi Cafe](https://github.com/Smit2192/Tanvi-Cafe) | Café menu and interactive billing demo with quantities, itemized receipts, and print controls. [Case study](https://smit2192.github.io/portfolio/case-studies/tanvi-cafe.html) |
 
 [View all public repositories →](https://github.com/Smit2192?tab=repositories)
 
@@ -101,6 +102,7 @@ Follow my latest public contributions and project updates on my [GitHub activity
 
 ## Connect
 
+- Portfolio: [smit2192.github.io/portfolio](https://smit2192.github.io/portfolio/) · [Printable résumé](https://smit2192.github.io/portfolio/resume.html)
 - Explore my work: [github.com/Smit2192](https://github.com/Smit2192)
 - Discuss ideas, issues, or contributions: [VPSPanel Community Issues](https://github.com/Smit2192/VPSPanel-Community/issues)
 
