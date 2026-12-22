@@ -58,7 +58,7 @@ A self-hosted VPS management panel for Linux, built around ASP.NET Core and SQL 
 | Manage | Project setup, service configuration, and Linux provisioning |
 | Monitor | Host metrics, project health checks, and alert records |
 
-**Status:** community preview · not a production-readiness claim.
+**Status:** community preview.
 
 [Read the docs](https://github.com/Smit2192/VPSPanel-Community#readme) · [Explore the roadmap](https://github.com/Smit2192/VPSPanel-Community/blob/main/ROADMAP.md) · [Contribute](https://github.com/Smit2192/VPSPanel-Community/blob/main/CONTRIBUTING.md)
 
@@ -73,15 +73,25 @@ A self-hosted VPS management panel for Linux, built around ASP.NET Core and SQL 
 
 ## GitHub activity
 
-Follow my latest public contributions and project updates on my [GitHub activity timeline](https://github.com/Smit2192#contribution-activity).
+Follow my latest public contributions and project updates on my [GitHub activity timeline](https://github.com/Smit2192?tab=overview).
 
 [![Public followers](https://img.shields.io/github/followers/Smit2192?style=flat-square&logo=github&label=Followers&color=159e98)](https://github.com/Smit2192?tab=followers)
 [![VPSPanel Community forks](https://img.shields.io/github/forks/Smit2192/VPSPanel-Community?style=flat-square&logo=github&label=VPSPanel%20forks&color=159e98)](https://github.com/Smit2192/VPSPanel-Community/forks)
 
+### Contribution animation
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/contributions-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity/contributions-light.svg" />
+  <img alt="Animated snake following my GitHub contribution calendar" src="./assets/activity/contributions-light.svg" width="100%" />
+</picture>
+
+<sub>Refreshed daily by <a href="https://github.com/Smit2192/Smit2192/actions/workflows/profile-activity.yml">GitHub Actions</a> using the open-source <a href="https://github.com/Platane/snk">snk</a> generator.</sub>
+
 ## Connect
 
 - Explore my work: [github.com/Smit2192](https://github.com/Smit2192)
-- Discuss ideas, issues, or contributions: [VPSPanel Community Discussions & Issues](https://github.com/Smit2192/VPSPanel-Community/issues)
+- Discuss ideas, issues, or contributions: [VPSPanel Community Issues](https://github.com/Smit2192/VPSPanel-Community/issues)
 
 <p align="center">
   <sub>Thanks for stopping by! Build useful things. Keep learning. Share what works.</sub>
