@@ -50,7 +50,7 @@
 <circle cx="495" cy="233" r="4" fill="#50687d"/>
 <text x="507" y="237" fill="#132d42" font-size="13" font-weight="600">Other</text>
 <text x="854" y="237" text-anchor="end" fill="#50687d" font-size="13">0.6%</text>
-<text x="24" y="309" fill="#50687d" font-size="11">Updated 2026-12-24 UTC · GitHub API</text>
+<text x="24" y="309" fill="#50687d" font-size="11">Updated 2026-12-25 UTC · GitHub API</text>
 <text x="854" y="309" fill="#50687d" font-size="11" text-anchor="end">Language shares exclude the profile README repository.</text>
 </g>
 </svg>
