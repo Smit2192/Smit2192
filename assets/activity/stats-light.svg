@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 324" width="880" height="324" role="img" aria-labelledby="title desc">
 <title id="title">GitHub profile statistics</title>
-<desc id="desc">9 public repositories, 6 stars, 58 calendar contributions; 4 active days, current streak 4 days, longest streak 4 days.</desc>
+<desc id="desc">9 public repositories, 6 stars, 58 calendar contributions; 4 active days, current streak 0 days, longest streak 4 days.</desc>
 <rect x="1" y="1" width="878" height="322" rx="16" fill="#f7fafc" stroke="#d4e0e8" stroke-width="2"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="24" y="31" font-size="20" font-weight="700" fill="#132d42">GitHub at a glance</text>
@@ -22,7 +22,7 @@
 <text x="255" y="190" fill="#2678c5" font-size="25" font-weight="700">4</text>
 <rect x="24" y="214" width="204" height="65" rx="9" fill="#ffffff" stroke="#d4e0e8"/>
 <text x="36" y="234" fill="#50687d" font-size="12">Current streak</text>
-<text x="36" y="263" fill="#087d80" font-size="25" font-weight="700">4d</text>
+<text x="36" y="263" fill="#087d80" font-size="25" font-weight="700">0d</text>
 <rect x="243" y="214" width="204" height="65" rx="9" fill="#ffffff" stroke="#d4e0e8"/>
 <text x="255" y="234" fill="#50687d" font-size="12">Longest streak</text>
 <text x="255" y="263" fill="#2678c5" font-size="25" font-weight="700">4d</text>
@@ -50,7 +50,7 @@
 <circle cx="495" cy="233" r="4" fill="#50687d"/>
 <text x="507" y="237" fill="#132d42" font-size="13" font-weight="600">Other</text>
 <text x="854" y="237" text-anchor="end" fill="#50687d" font-size="13">0.6%</text>
-<text x="24" y="309" fill="#50687d" font-size="11">Updated 2026-12-25 UTC · GitHub API</text>
+<text x="24" y="309" fill="#50687d" font-size="11">Updated 2026-12-26 UTC · GitHub API</text>
 <text x="854" y="309" fill="#50687d" font-size="11" text-anchor="end">Language shares exclude the profile README repository.</text>
 </g>
 </svg>
